@@ -1,0 +1,24 @@
+name: gg4257-irp-clean
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  - python=3.10
+  - pandas=2.3.3
+  - numpy=1.26.4
+  - geopandas=0.14.0
+  - shapely=2.0
+  - osmnx=1.5.0
+  - networkx=3.2
+  - matplotlib=3.8.0
+  - rasterio=1.3.9
+  - scikit-learn=1.7.2
+  - scipy=1.11
+  - fiona=1.9.6
+  - pyproj=3.6.1
+  - requests
+  - jupyterlab
+  - ipykernel
+
