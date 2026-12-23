@@ -1,0 +1,25 @@
+subset,sites,group,residents,coverage_10_pct,coverage_15_pct
+All selected parks,114,population,494399,63.79523421366144,86.30337035471351
+All selected parks,114,children_0_14,77318,60.55769678470731,84.71507281616182
+All selected parks,114,adults_15_64,354795,65.71203089107794,87.4220324412689
+All selected parks,114,older_65_plus,62286,56.89561057059371,81.90283530809492
+At least one recorded selected amenity,18,population,494399,20.190170287561262,43.46307334764027
+At least one recorded selected amenity,18,children_0_14,77318,16.485165162057996,38.28474611345353
+At least one recorded selected amenity,18,adults_15_64,354795,21.795684832086135,46.05335475415381
+At least one recorded selected amenity,18,older_65_plus,62286,15.64396493594066,35.13630671418939
+Recorded toilets (including seasonal),11,population,494399,9.2742906033386,24.231238331792742
+Recorded toilets (including seasonal),11,children_0_14,77318,7.846814454590135,21.202048682066273
+Recorded toilets (including seasonal),11,adults_15_64,354795,9.771558223763018,25.286996716413704
+Recorded toilets (including seasonal),11,older_65_plus,62286,8.213723790257843,21.977651478662942
+Park with measured NDVI,68,population,494399,52.06887554384212,79.40266869471823
+Park with measured NDVI,68,children_0_14,77318,49.52663028014175,77.62746061719135
+Park with measured NDVI,68,adults_15_64,354795,54.04332079087924,80.9450527769557
+Park with measured NDVI,68,older_65_plus,62286,43.97777991844074,72.82053752047008
+Confirmed relatively greener park,34,population,494399,29.070042617400116,58.0442112544726
+Confirmed relatively greener park,34,children_0_14,77318,26.98466075170077,54.40518378644042
+Confirmed relatively greener park,34,adults_15_64,354795,30.16840710833016,60.121760453219466
+Confirmed relatively greener park,34,older_65_plus,62286,25.402177054233697,50.727290241787884
+Possible greener park (upper sensitivity bound),80,population,494399,51.6742550045611,73.31082789406936
+Possible greener park (upper sensitivity bound),80,children_0_14,77318,45.76812643886288,68.72914457176854
+Possible greener park (upper sensitivity bound),80,adults_15_64,354795,54.16620865570259,75.39762398004481
+Possible greener park (upper sensitivity bound),80,older_65_plus,62286,44.81103297691295,67.11138939729635
